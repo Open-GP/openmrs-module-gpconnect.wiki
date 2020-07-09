@@ -17,4 +17,5 @@
 * Inactive patient - A patient who has not visited their GP in over five years.
 * Sensitive patient - GP records sometimes contain information that is confidential information about a third party which the patient must not see. There may also be information that may harm the patient, a diagnosis, abnormal result or opinion that the patient is not aware of. It may also contain information that the patient believes is mistaken or wants to have removed from the record. For brevity we refer to all such information as 'sensitive data'.
 * Superseded patient - A superseded record is one where the original NHS Number has been replaced with a new one. This is likely due to the original record having been a duplicate.
+* Voided patient - A patient that is kept, but marked as deleted in the system, which can be found via the patient id but not via search.
 * Structured record of a patient - A record of the allergies & medications of a patient - not a full medical record.
