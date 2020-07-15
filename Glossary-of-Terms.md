@@ -3,6 +3,7 @@
 * [HL7](https://www.hl7.org/) - Health Level Seven or HL7 refers to a set of international standards for the transfer of clinical and administrative data between software applications used by various healthcare providers.
 * [FHIR (Fast Healthcare Interoperability Resources)](http://hl7.org/fhir/) - A next generation standards framework created by HL7.
 * [GP Connect](https://digital.nhs.uk/services/gp-connect) - A service that allows GP practices and authorised clinical staff to share and view GP practice clinical information and data between IT systems, quickly and efficiently.
+* [OpenMRS REST API endpoint](http://localhost:8080/openmrs/ws/rest/v1/{resource}) - this can be requested to to ensure that our API returns the expected output.
 
 **FHIR resources with the GP Connect standard**
 * [Patient](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Patient-1) - Information about an individual or animal receiving health care services.
