@@ -20,9 +20,7 @@
 
 * We should create a wiki page for each tech chat session - Trystan - **DONE**
 
-  -- Put reference to [OpenMRS REST API endpoint](http://localhost:8080/openmrs/ws/rest/v1/patient) in wiki
-
-  -- Put reference to [Glossary of NHS Connect](https://github.com/nhsconnect/gpconnect/blob/develop/_data/glossary.yml) in wiki
+* Add references to [OpenMRS REST API endpoint](http://localhost:8080/openmrs/ws/rest/v1/patient) and [Glossary of NHS Connect](https://github.com/nhsconnect/gpconnect/blob/develop/_data/glossary.yml) in wiki - Trystan - **DONE**
 
 * Move operation outcome logic down to Operation Outcome creation - Stephanie/Trystan - **DONE**
 
