@@ -1,0 +1,7 @@
+Unlike patient or practitioner resources, there is no representation in the OpenMRS core data model for appointments (or related resources: timeslot, schedule). That means the gpconnect module will need an appointment module to provide the data model (and the user interface). There are 2 main appointment modules: [appointmentscheduling](https://github.com/openmrs/openmrs-module-appointmentscheduling) (part of the reference application and currently part of the opengp distro) and [bahmni appointments](https://github.com/Bahmni/openmrs-module-appointments). We will integrate with the appointmentscheduling module as it's part of the reference application.
+
+The appointment FHIR resources are not yet implemented in the fhir2 module - there is a ticket in their backlog: https://issues.openmrs.org/browse/FM2-131. The plan is for it to support both of the modules. The architectural approach to achieve that is add the provider in the fhir2 module while the service and translator layers will be in the associated modules.
+
+The architectural approach we will take is to implement all layers (provider, service, translator) in the gpconnect module and rely on the appointmentscheduling module for data modelling / data access. This should keep our code simple and also easy to integrate with the appointments feature when implemented in fhir2 module.
+
+Depending on how the development for fhir2 module goes, we might want to help after we implement in gpconnect given the knowledge we will acquire
