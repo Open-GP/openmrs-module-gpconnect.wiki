@@ -1,4 +1,4 @@
-A list of assumptions made on the project.
+A list of assumptions made in the project.
 
 
 
