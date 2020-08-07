@@ -16,4 +16,14 @@ A list of assumptions made in the project.
 
 * In a situation where, given no identifiers, a GET request is made to a resource’s endpoint ( i.e.  `{{base url}}/Patient/` and  `{{base url}}/Practitioner/`), we assume an Operation outcome is returned specifying the absence of an identifier.
 
+## Inconsistencies 
+
+***
+> In the case of ambiguity, we generally rely on the GP Connect[feature tests](https://github.com/Open-GP/gpconnect-provider-testing) as the source of truth. Below are instances of such discrepancies.
+
+| Feature 	| Story link 	| Notes from feature test 	| Notes from documentation 	| Conclusion 	|
+|-	|-	|-	|-	|-	|
+| Return SDS role profile ID when reading and searching a practitioner 	| [Link](https://trello.com/c/fvpwKCcv/38-add-sds-role-profile-identifier-field-to-practitioner) 	| FocusedTests/PractitionerRead.feature, ln 21  And the Practitioner SDS Role Profile Identifier should be valid for `<numberOfRoleIdentifiers>` Role Profile Identifiers 	| Response body contains SDS-user-id but no SDS-role-profile-id in [documentation](https://developer.nhs.uk/apis/gpconnect-1-2-2/foundations_use_case_read_a_practitioner.html) and [swagger](http://orange.testlab.nhs.uk/swagger-v1-appointments.html)   However, role profile is referred to [here](https://developer.nhs.uk/apis/spine-core/build_directory.html) but not in a particularly useful way in terms of implementation 	| In this case, we retain the feature tests as the source of truth 	|
+| Register a patient 	| [Link](https://trello.com/c/24q8vkWc/11-register-a-patient)	|   FocusedTests/RegisterPatientSteps.cs, ln 645  Implies that the `RegistrationType` extension url should be  "https://fhir.nhs.uk/STU3/CodeSystem/CareConnect-RegistrationType-1"  	| According to the [GP Connect documentation,](https://developer.nhs.uk/apis/gpconnect-1-2-7/foundations_use_case_register_a_patient.html)   the `RegistrationType url` should be "https://fhir.nhs.uk/CareConnect-RegistrationType-1" 	| In this case, we retain the feature tests as the source of truth 	|
+|  	|  	|  	|  	|  	|
 
