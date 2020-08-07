@@ -10,7 +10,7 @@ A list of assumptions made in the project.
 
 ## On searching for a patient:
 
-* To validate an NHS Number, an adjustment was made to the checked number validation method provided in the following [file](https://github.com/health-and-care-developer-network/health-and-care-developer-network/blob/master/source/number/number/uk/nhs/hdn/number/NhsNumber.java)
+* To validate an NHS Number, an adjustment was made to the checked number validation method provided in the following [file](https://github.com/health-and-care-developer-network/health-and-care-developer-network/blob/b2aa716d741de2095c651b51b82b0dc79b66a5e2/source/number/number/uk/nhs/hdn/number/NhsNumberExtractingCheckDigitCalculator.java)
 
 ## Retrieving a resource with no specified parameters: 
 
