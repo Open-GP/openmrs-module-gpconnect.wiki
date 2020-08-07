@@ -19,7 +19,7 @@ A list of assumptions made in the project.
 ## Inconsistencies 
 
 ***
-> In the case of ambiguity, we generally rely on the GP Connect[feature tests](https://github.com/Open-GP/gpconnect-provider-testing) as the source of truth. Below are instances of such discrepancies.
+> In the case of ambiguity, we generally rely on the GP Connect [feature tests](https://github.com/Open-GP/gpconnect-provider-testing) as the source of truth. Below are instances of such discrepancies.
 
 | Feature 	| Story link 	| Notes from feature test 	| Notes from documentation 	| Conclusion 	|
 |-	|-	|-	|-	|-	|
