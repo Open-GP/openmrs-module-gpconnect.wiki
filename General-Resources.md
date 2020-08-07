@@ -36,7 +36,7 @@
 * [Demonstrator data](http://orange.testlab.nhs.uk/demonstrator-test-data.html) - Data related to the demonstrator
 * [Postman Samples](http://orange.testlab.nhs.uk/) - Allows test calls against the API reference implementation.
 * [Foundations](http://orange.testlab.nhs.uk/swagger-v1-appointments.html) - Covers Metadata, Patient, Practitioner, Organisation and Location endpoints
-* [Appointment Management](http://orange.testlab.nhs.uk/swagger-v1-appointments.html) Covers interacting with Slots and Appointments
+* [Appointment Management](http://orange.testlab.nhs.uk/swagger-v1-appointments.html) - Covers interacting with Slots and Appointments
 
 ## FHIR
 > FHIR is a standard describing data resources and an application programming interface (API) for exchanging electronic health records 
@@ -58,7 +58,7 @@
 > General helpful resources
 
 * [Personal Demographic Service](https://developer.nhs.uk/apis/gpconnect-1-2-7/integration_personal_demographic_service.html) - Tracing of patients to obtain their NHS number, date of birth and current registered GP organisation.
-* [NHS Number Validation](https://github.com/health-and-care-developer-network/health-and-care-developer-network/blob/master/source/number/number/uk/nhs/hdn/number/NhsNumber.java) Repository containing logic for NHS number validation
+* [NHS Number Validation](https://github.com/health-and-care-developer-network/health-and-care-developer-network/blob/master/source/number/number/uk/nhs/hdn/number/NhsNumber.java) - Repository containing logic for NHS number validation
 
 
 
